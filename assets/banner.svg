@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" fill="none">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="998" height="248" rx="20"/>
+    </clipPath>
+    <radialGradient id="emeraldGlow" cx="0.15" cy="0.15" r="0.55">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigoGlow" cx="0.88" cy="0.85" r="0.55">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#18181b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Surface -->
+  <rect x="1" y="1" width="998" height="248" rx="20" fill="#09090b"/>
+
+  <!-- Subtle Grid & Ambient Glows -->
+  <g clip-path="url(#cardClip)">
+    <rect width="1000" height="250" fill="url(#grid)" opacity="0.85"/>
+    <rect width="1000" height="250" fill="url(#emeraldGlow)"/>
+    <rect width="1000" height="250" fill="url(#indigoGlow)"/>
+  </g>
+
+  <!-- Hairline Border -->
+  <rect x="1" y="1" width="998" height="248" rx="20" stroke="#27272a" stroke-width="2"/>
+
+  <!-- Top Status Pill -->
+  <rect x="52" y="38" width="212" height="28" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <circle cx="69" cy="52" r="4" fill="#10b981"/>
+  <text x="82" y="56" fill="#d4d4d8" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">~/IamCarron · Spain</text>
+
+  <!-- Hero Title & Tagline -->
+  <text x="52" y="124" fill="#ffffff" font-size="54" font-weight="800" letter-spacing="-1.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Carrón</text>
+  <text x="54" y="160" fill="#34d399" font-size="16" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&gt; I love to make tools for fun &gt;:)</text>
+
+  <!-- Domain Pills -->
+  <rect x="52" y="188" width="146" height="26" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="125" y="205" text-anchor="middle" fill="#a1a1aa" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Systems &amp; Homebrew</text>
+
+  <rect x="208" y="188" width="128" height="26" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="272" y="205" text-anchor="middle" fill="#a1a1aa" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Self-Hosted Apps</text>
+
+  <rect x="346" y="188" width="154" height="26" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="423" y="205" text-anchor="middle" fill="#a1a1aa" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Security &amp; Automation</text>
+
+  <!-- Right Minimalist Terminal Card -->
+  <rect x="652" y="38" width="296" height="176" rx="14" fill="#111114" stroke="#27272a" stroke-width="1.5"/>
+  <line x1="652" y1="68" x2="948" y2="68" stroke="#27272a" stroke-width="1"/>
+  <circle cx="672" cy="53" r="4.5" fill="#3f3f46"/>
+  <circle cx="688" cy="53" r="4.5" fill="#3f3f46"/>
+  <circle cx="704" cy="53" r="4.5" fill="#3f3f46"/>
+  <text x="932" y="57" text-anchor="end" fill="#71717a" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">zsh</text>
+
+  <!-- Terminal Lines -->
+  <text x="672" y="96" fill="#71717a" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$ whoami</text>
+  <text x="748" y="96" fill="#fafafa" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">carron</text>
+
+  <text x="672" y="124" fill="#71717a" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$ stack</text>
+  <text x="748" y="124" fill="#e4e4e7" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C/C++ · JS/TS · Bash · PS</text>
+
+  <text x="672" y="152" fill="#71717a" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$ build</text>
+  <text x="748" y="152" fill="#34d399" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Switch · Docker · Edge</text>
+
+  <text x="672" y="180" fill="#71717a" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$ site</text>
+  <text x="748" y="180" fill="#818cf8" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">https://carron.es</text>
+</svg>
