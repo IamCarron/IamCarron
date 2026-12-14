@@ -10,7 +10,7 @@
   </a>
   &nbsp;
   <a href="https://gas4route.es">
-    <img src="https://img.shields.io/badge/gas4route.es-09090b?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Gas4Route" />
+    <img src="./assets/badge-gas4route.svg" height="28" alt="Gas4Route" />
   </a>
   &nbsp;
   <a href="mailto:contacto@carron.es">
